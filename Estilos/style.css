@@ -1,0 +1,76 @@
+.Logo{
+    display: block;
+    margin: auto;
+    width: 185px;
+    height: auto;
+    border-radius: 48%;
+}
+h1{
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    color: rgb(32, 104, 104);
+    font-weight: 700;
+
+}
+body{
+    background-color: rgb(253, 222, 184);
+}
+.Boton{
+    display: block;
+    color: rgb(32, 104, 104);
+    background-color: rgb(233, 172, 81);
+    border: none;
+    border-radius: 20px;/* Esquinas redondeadas */
+    width: 220px; /* Ancho del botón */
+    height: 45px;/* Altura del botón */
+    font-family: Arial , sans-serif;
+    font-size: 14px;
+    cursor: pointer; /* Cursor en forma de mano */
+    margin-top: 10px;/* Separación de la contraseña */
+
+}
+/* CAMBIO: Efecto cuando pasamos el ratón */
+.Boton:hover{
+    background-color:rgb(176, 145, 111); ;
+}
+.contraseña{
+    display: block;
+    
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: none;
+    gap: 8px;
+
+
+
+}
+form input{
+    width: 250px;
+    height: 25px;
+    border-radius: 8px;
+    border: 1px solid gray ;
+    padding: 5px 10px;
+    font-size: 14   px;
+    text-align: center;
+
+}
+form input:focus{
+    border-color:rgb(32, 104, 104) ;/* Borde verde azulado */
+    outline: 2px solid rgb(17, 124, 246);/* Resalta la caja */
+    background-color:rgb(255, 250, 240) ;/* Fondo de la caja de texto */
+}
+
+.Formulario label, .Formulario input{
+    width: 290px;
+    max-width: 90%;
+    
+}
+/* CAMBIO: Alineamos Usuario y Contraseña a la izquierda */
+.Formulario label {
+    text-align: left;
+}
