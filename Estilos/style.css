@@ -22,10 +22,11 @@ body{
     background-color: rgb(233, 172, 81);
     border: none;
     border-radius: 20px;/* Esquinas redondeadas */
-    width: 220px; /* Ancho del botón */
+    width: 300px; /* Ancho del botón */
     height: 45px;/* Altura del botón */
-    font-family: Arial , sans-serif;
-    font-size: 14px;
+    font-family:  "Times New Roman", serif;
+    font-weight: 700;
+    font-size: 25px;
     cursor: pointer; /* Cursor en forma de mano */
     margin-top: 10px;/* Separación de la contraseña */
 
@@ -73,4 +74,10 @@ form input:focus{
 /* CAMBIO: Alineamos Usuario y Contraseña a la izquierda */
 .Formulario label {
     text-align: left;
+}
+h2{
+    cursor: pointer;
+}
+h3{
+    cursor: pointer;
 }
