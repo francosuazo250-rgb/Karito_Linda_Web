@@ -77,7 +77,14 @@ form input:focus{
 }
 h2{
     cursor: pointer;
+    font-size: 18px;
+    color: rgb(32, 104, 104);
+    margin: -5px;
+
 }
 h3{
     cursor: pointer;
+    font-size: 17px;
+    margin: -4px;
+    font-weight: 700;
 }
